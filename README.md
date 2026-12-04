@@ -123,9 +123,9 @@ worth the hype, or how to make a Linux desktop look good.
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/luviuche/clasificador-generos-musicales/pull/3) in [luviuche/clasificador-generos-musicales](https://github.com/luviuche/clasificador-generos-musicales)
-2. 💪 Opened PR [#3](https://github.com/luviuche/clasificador-generos-musicales/pull/3) in [luviuche/clasificador-generos-musicales](https://github.com/luviuche/clasificador-generos-musicales)
-3. 🎉 Merged PR [#2](https://github.com/luviuche/clasificador-generos-musicales/pull/2) in [luviuche/clasificador-generos-musicales](https://github.com/luviuche/clasificador-generos-musicales)
+1. 🎉 Merged PR [#7](https://github.com/luviuche/clasificador-generos-musicales/pull/7) in [luviuche/clasificador-generos-musicales](https://github.com/luviuche/clasificador-generos-musicales)
+2. 💪 Opened PR [#7](https://github.com/luviuche/clasificador-generos-musicales/pull/7) in [luviuche/clasificador-generos-musicales](https://github.com/luviuche/clasificador-generos-musicales)
+3. 🎉 Merged PR [#6](https://github.com/luviuche/clasificador-generos-musicales/pull/6) in [luviuche/clasificador-generos-musicales](https://github.com/luviuche/clasificador-generos-musicales)
 4. 🔒 Closed issue [#3](https://github.com/luviuche/mi-primer-repo/issues/3) in [luviuche/mi-primer-repo](https://github.com/luviuche/mi-primer-repo)
 5. ℹ️ Assigned issue [#5](https://github.com/luviuche/mi-primer-repo/issues/5) in [luviuche/mi-primer-repo](https://github.com/luviuche/mi-primer-repo)
 <!--END_SECTION:activity-->
